@@ -1,0 +1,61 @@
+"use client"
+
+import { useState } from "react"
+import {
+  BarChart, Bar, XAxis, YAxis, ResponsiveContainer, Tooltip,
+  PieChart, Pie, Cell
+} from "recharts"
+
+const barData = [
+  { month: "Apr 1", allowed: 2500, suspicious: 1000 },
+  { month: "Apr 5", allowed: 3200, suspicious: 1200 },
+  { month: "Apr 10", allowed: 2800, suspicious: 1600 },
+  { month: "Apr 15", allowed: 3500, suspicious: 1400 },
+  { month: "Apr 20", allowed: 3000, suspicious: 2000 },
+  { month: "Apr 25", allowed: 4200, suspicious: 1800 },
+]
+
+const pieData = [
+  { name: "Cache Hit", value: 70 },
+  { name: "Misses", value: 30 },
+]
+
+const COLORS = ["#4F46E5", "#CBD5E1"]
+
+export default function DashboardPage() {
+  const [activeNav, setActiveNav] = useState("Overview")
+
+  const navItems = ["Overview", "Deployments", "Backups", "Branches", "Insights", "Network"]
+
+  return (
+    <div className="flex min-h-screen bg-slate-950 text-slate-100">
+      {/* Sidebar */}
+      <aside className="w-64 bg-slate-900 border-r border-slate-800 p-4 flex flex-col">
+        <h1 className="text-xl font-bold mb-6">Mobility-West-01</h1>
+        <nav className="flex-1">
+          <ul className="space-y-2">
+            {navItems.map(item => (
+              <li key={item}>
+                <button
+                  className={`w-full text-left px-3 py-2 rounded-lg ${
+                    activeNav === item ? "bg-indigo-600 text-white" : "hover:bg-slate-800"
+                  }`}
+                  onClick={() => setActiveNav(item)}
+                >
+                  {item}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </aside>
+
+      {/* Main content */}
+      <main className="flex-1 p-6">
+        <h2 className="text-2xl font-bold mb-6">{activeNav}</h2>
+        {/* add KPI cards, charts, etc. here (same as before) */}
+      </main>
+    </div>
+  )
+}
+
