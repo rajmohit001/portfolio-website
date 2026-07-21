@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Mohit Raj",
-  url: "https://mohitraj.com",
+  url: "https://mohit.club",
   description:
     "Product Manager focused on growth, PLG & AI-driven product strategy.",
   baseLinks: {

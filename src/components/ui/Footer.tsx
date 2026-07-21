@@ -4,18 +4,24 @@ import { DatabaseLogo } from "../../../public/DatabaseLogo"
 import ThemeSwitch from "../ThemeSwitch"
 
 const navigation = {
-  
   company: [
     { name: "About", href: "/about", external: false },
-    { name: "Projects", href: "#", external: true },
-    { name: "Skills", href: "#", external: false },
+    { name: "Projects", href: "/pricing", external: false },
+    { name: "Skills", href: "/changelog", external: false },
     { name: "Resume", href: "#", external: false },
   ],
   legal: [
-    { name: "Linkedin", href: "#", external: false },
-    { name: "Github", href: "#", external: false },
-    { name: "Email", href: "#", external: false },
-     ],
+    {
+      name: "LinkedIn",
+      href: "https://www.linkedin.com/in/mohit-raj01",
+      external: true,
+    },
+    {
+      name: "Email",
+      href: "mailto:mohit2907raj@gmail.com",
+      external: true,
+    },
+  ],
 }
 
 export default function Footer() {
@@ -31,10 +37,8 @@ export default function Footer() {
             <div className="flex space-x-6">
               <ThemeSwitch />
             </div>
-            <div></div>
           </div>
           <div className="mt-16 grid gap-14 sm:gap-8 md:grid-cols-2 xl:col-span-2 xl:mt-0">
-           
             <div className="grid grid-cols-2 gap-8">
               <div>
                 <h3 className="text-sm font-semibold leading-6 text-gray-900 dark:text-gray-50">
@@ -43,7 +47,7 @@ export default function Footer() {
                 <ul
                   role="list"
                   className="mt-6 space-y-4"
-                  aria-label="Quick links Company"
+                  aria-label="Quick links"
                 >
                   {navigation.company.map((item) => (
                     <li key={item.name} className="w-fit">
@@ -74,7 +78,7 @@ export default function Footer() {
                 <ul
                   role="list"
                   className="mt-6 space-y-4"
-                  aria-label="Quick links Legal"
+                  aria-label="Social links"
                 >
                   {navigation.legal.map((item) => (
                     <li key={item.name} className="w-fit">
@@ -103,7 +107,7 @@ export default function Footer() {
         </div>
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-gray-200 pt-8 sm:mt-20 sm:flex-row lg:mt-24 dark:border-gray-800">
           <p className="text-sm leading-5 text-gray-500 dark:text-gray-400">
-            &copy; {new Date().getFullYear()} Mohit Raj. All rights reserved.
+            &copy; {new Date().getFullYear()} Mohit Raj. All rights reserved.
           </p>
           <div className="rounded-full border border-gray-200 py-1 pl-1 pr-2 dark:border-gray-800">
             <div className="flex items-center gap-1.5">

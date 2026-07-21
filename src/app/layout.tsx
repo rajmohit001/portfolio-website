@@ -13,7 +13,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mohitraj.com"),
+  metadataBase: new URL("https://mohit.club"),
   title: {
     default: siteConfig.name,
     template: `%s | ${siteConfig.name}`,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Mohit Raj",
-      url: "https://mohitraj.com",
+      url: "https://mohit.club",
     },
   ],
   creator: "Mohit Raj",
