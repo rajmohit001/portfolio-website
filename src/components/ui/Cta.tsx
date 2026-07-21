@@ -39,8 +39,8 @@ export default function Cta() {
               </h3>
               <p className="mx-auto mt-4 max-w-2xl text-gray-600 sm:text-lg dark:text-gray-400">
                 <Balancer>
-                  Whether it’s product strategy, growth, or tech — I’d love to connect.
-                  downtime.
+                  Whether it’s product strategy, growth, or tech — I’d love to
+                  connect.
                 </Balancer>
               </p>
             </div>
@@ -61,25 +61,25 @@ export default function Cta() {
                     id="email"
                     className="h-10 w-full min-w-0 flex-auto"
                     inputClassName="h-full"
-                    placeholder="Your Work Email "
+                    placeholder="Your email"
                   />
                   <Button
                     className="h-10 w-full sm:w-fit sm:flex-none"
                     type="submit"
                     variant="primary"
                   >
-                    Get started
+                    Say Hello
                   </Button>
                 </form>
               </div>
             </div>
             <p className="mt-4 text-xs text-gray-600 sm:text-sm dark:text-gray-400">
-              Not sure where to start? Let’s connect on LinkedI{" "}
+              Prefer LinkedIn?{" "}
               <a
                 href="#"
                 className="font-semibold text-indigo-600 hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400"
               >
-                Say Hello
+                Connect with me
               </a>
             </p>
           </div>

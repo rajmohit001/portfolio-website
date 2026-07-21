@@ -26,8 +26,8 @@ export default function Hero() {
         className="mt-8 flex w-full animate-slide-up-fade flex-col justify-center gap-3 px-3 sm:flex-row"
         style={{ animationDuration: "1100ms" }}
       >
-        <Button className="h-10 font-semibold">
-          <Link href="#">Start 14-day trial</Link>
+        <Button className="h-10 font-semibold" asChild>
+          <Link href="/pricing">View Projects</Link>
         </Button>
 
         <Button
@@ -36,11 +36,10 @@ export default function Hero() {
           className="group gap-x-2 bg-transparent font-semibold hover:bg-transparent dark:bg-transparent hover:dark:bg-transparent"
         >
           <Link
-            href="https://www.youtube.com/watch?v=QRZ_l7cVzzU"
+            href="#footer"
             className="ring-1 ring-gray-200 sm:ring-0 dark:ring-gray-900"
-            target="_blank"
           >
-            Watch video
+            Let&apos;s Connect
           </Link>
         </Button>
       </div>

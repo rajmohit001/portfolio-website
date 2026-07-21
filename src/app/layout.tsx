@@ -13,17 +13,26 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yoururl.com"),
-  title: siteConfig.name,
+  metadataBase: new URL("https://mohitraj.com"),
+  title: {
+    default: siteConfig.name,
+    template: `%s | ${siteConfig.name}`,
+  },
   description: siteConfig.description,
-  keywords: ["Marketing", "Database", "Software"],
+  keywords: [
+    "Product Manager",
+    "Growth",
+    "PLG",
+    "AI Product Strategy",
+    "Mohit Raj",
+  ],
   authors: [
     {
-      name: "yourname",
-      url: "",
+      name: "Mohit Raj",
+      url: "https://mohitraj.com",
     },
   ],
-  creator: "yourname",
+  creator: "Mohit Raj",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -36,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.name,
     description: siteConfig.description,
-    creator: "@yourname",
+    creator: "@mohitraj",
   },
   icons: {
     icon: "/favicon.ico",

@@ -40,8 +40,8 @@ export function Navigation() {
       <div className="w-full md:my-auto">
         <div className="relative flex items-center justify-between">
           <Link href={siteConfig.baseLinks.home} aria-label="Home">
-            <span className="sr-only">Company logo</span>
-            <DatabaseLogo className="w-28 md:w-32" />
+            <span className="sr-only">Mohit Raj logo</span>
+            <DatabaseLogo className="w-36 md:w-40" />
           </Link>
           <nav className="hidden md:absolute md:left-1/2 md:top-1/2 md:block md:-translate-x-1/2 md:-translate-y-1/2 md:transform">
             <div className="flex items-center gap-10 font-medium">
@@ -55,21 +55,23 @@ export function Navigation() {
                 className="px-2 py-1 text-gray-900 dark:text-gray-50"
                 href={siteConfig.baseLinks.pricing}
               >
-                Project & Case Studies
+                Projects & Case Studies
               </Link>
               <Link
                 className="px-2 py-1 text-gray-900 dark:text-gray-50"
                 href={siteConfig.baseLinks.changelog}
               >
-                Skills & Certications
+                Skills & Certifications
               </Link>
             </div>
           </nav>
-          <Button className="hidden h-10 font-semibold md:flex">
-            {"Let's Connect"}
+          <Button className="hidden h-10 font-semibold md:flex" asChild>
+            <Link href="#footer">Let&apos;s Connect</Link>
           </Button>
           <div className="flex gap-x-2 md:hidden">
-            <Button>{"Let's Connect"}</Button>
+            <Button asChild>
+              <Link href="#footer">Let&apos;s Connect</Link>
+            </Button>
             <Button
               onClick={() => setOpen(!open)}
               variant="light"
@@ -94,10 +96,14 @@ export function Navigation() {
               <Link href={siteConfig.baseLinks.about}>About</Link>
             </li>
             <li onClick={() => setOpen(false)}>
-              <Link href={siteConfig.baseLinks.pricing}>Pricing</Link>
+              <Link href={siteConfig.baseLinks.pricing}>
+                Projects & Case Studies
+              </Link>
             </li>
             <li onClick={() => setOpen(false)}>
-              <Link href={siteConfig.baseLinks.changelog}>Changelog</Link>
+              <Link href={siteConfig.baseLinks.changelog}>
+                Skills & Certifications
+              </Link>
             </li>
           </ul>
         </nav>

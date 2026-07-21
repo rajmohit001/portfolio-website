@@ -1,7 +1,8 @@
 export const siteConfig = {
-  name: "Database",
-  url: "https://database.tremor.so",
-  description: "The database for modern applications.",
+  name: "Mohit Raj",
+  url: "https://mohitraj.com",
+  description:
+    "Product Manager focused on growth, PLG & AI-driven product strategy.",
   baseLinks: {
     home: "/",
     about: "/about",
